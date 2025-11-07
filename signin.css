@@ -1,0 +1,66 @@
+.main {
+    font-family:"Stack Sans Headline", sans-serif;
+}
+
+
+.header {
+    margin: -8px;
+}
+
+
+.container-fluid {
+    padding: 8px 8px;
+}
+
+
+.navbar-brand {
+    margin-left: 13px;
+}
+
+
+.fa-burger {
+    font-size: 35px;
+
+
+}
+
+
+.nav-link {
+    margin: 0 -15px 0 270px; }
+
+.navbar-nav {
+    font-size: 20px;
+}
+
+
+.fa-cart-shopping {
+    font-size: 35px;
+    margin-right: 20px;
+}
+
+
+.bg-image{
+    background-image:url('./bg2.jpg');
+    background-size: cover; /* fill entire area*/
+    background-position: center; /* center the image*/
+    background-repeat: no-repeat;
+    height: 700px;
+}
+
+
+.menu{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+
+.card:hover {
+    transform: translateY(-15px);
+}
+
+
+.card-text {
+    text-align: center; color: white; background-color: black;
+}
+
